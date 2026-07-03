@@ -1,0 +1,11 @@
+pedido_id,cliente_id,producto_id,cantidad,fecha_pedido,estado
+5001,1,100,2,2026-06-25,completado
+5002,2,102,1,2026-06-25,completado
+5003,1,104,1,2026-06-26,completado
+5004,3,101,1,2026-06-26,cancelado
+5005,4,103,1,2026-06-27,completado
+5006,5,100,3,2026-06-27,completado
+5007,2,104,2,2026-06-28,completado
+5008,1,102,1,2026-06-29,completado
+5009,3,101,2,2026-06-30,completado
+5010,4,100,1,2026-07-01,completado

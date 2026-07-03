@@ -1,0 +1,36 @@
+# --- Gateway Connection ---
+# Credenciales via variables de entorno (ver .env.example / .env)
+gateways:
+  postgres:
+    connection:
+      type: postgres
+      host: '{{ env_var("POSTGRES_HOST", "localhost") }}'
+      port: {{ env_var("POSTGRES_PORT", 5432) }}
+      user: '{{ env_var("POSTGRES_USER", "sqlmesh") }}'
+      password: '{{ env_var("POSTGRES_PASSWORD", "sqlmesh") }}'
+      database: '{{ env_var("POSTGRES_DB", "sqlmesh") }}'
+
+default_gateway: postgres
+
+# --- Physical Schema Naming ---
+# Nombre del schema físico donde se materializan las tablas reales
+# (los schemas virtuales -- prod: raw/staging/intermediate/warehouse -- no cambian)
+physical_schema_mapping:
+  '^raw$': physical_raw
+  '^staging$': physical_staging
+  '^intermediate$': physical_intermediate
+
+physical_table_naming_convention: table_only
+
+# --- Model Defaults ---
+model_defaults:
+  dialect: postgres
+  start: 2026-06-25
+  cron: '@daily'
+
+linter:
+  enabled: true
+  rules:
+    - ambiguousorinvalidcolumn
+    - invalidselectstarexpansion
+    - noambiguousprojections

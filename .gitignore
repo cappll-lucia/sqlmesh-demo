@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.cache
+secrets/
+logs/
+
+# Environment variables (contains local Postgres credentials)
+.env
+
+# Postgres data volume (if ever bind-mounted locally)
+pgdata/

@@ -1,0 +1,6 @@
+cliente_id,nombre,email,fecha_alta,pais
+1,Ana Gomez,ana.gomez@mail.com,2024-01-15,AR
+2,Bruno Diaz,bruno.diaz@mail.com,2024-02-20,AR
+3,Carla Ruiz,carla.ruiz@mail.com,2024-03-05,CL
+4,Diego Perez,diego.perez@mail.com,2024-04-10,UY
+5,Elena Sosa,elena.sosa@mail.com,2024-05-22,AR
